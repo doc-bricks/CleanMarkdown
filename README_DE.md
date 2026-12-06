@@ -274,7 +274,7 @@ CleanMarkdown ist Teil der [`doc-bricks`](https://github.com/doc-bricks) Dokumen
 | **[file-bricks/ExplorerPro](https://github.com/file-bricks/ExplorerPro)** | Moderner Multi-Tab-Dateimanager | Schnelle FTS5-Suche, Batch-Aktionen, Privacy-First |
 | **[file-bricks/ProSync](https://github.com/file-bricks/ProSync)** | Bidirektionale Synchronisation & SQLite-WAL-Backups | Sichere Checkpoints, Zero-Egress, Audit-Logs |
 | **[dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox)** | Lokales Code-Snippet- & Notizbuch-Tool | Syntax-Highlighting, Sofortsuche, lokaler Speicher |
-| **[ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp)** | Model Context Protocol Dateisystem-Werkzeuge | Sichere Agenten-Tools mit Dry-Run-Absicherung |
+| **[open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp)** | Model Context Protocol Dateisystem-Werkzeuge | Sichere Agenten-Tools mit Dry-Run-Absicherung |
 | **[open-bricks/open-bricks](https://github.com/open-bricks)** | Dachorganisation für Local-First Desktop-Anwendungen | Standardisierte Qualitäts-, Datenschutz- & Paketierungs-Richtlinien |
 
 ---
