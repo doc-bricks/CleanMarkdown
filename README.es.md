@@ -257,7 +257,7 @@ CleanMarkdown forma parte de la suite documental [`doc-bricks`](https://github.c
 | **[file-bricks/ExplorerPro](https://github.com/file-bricks/ExplorerPro)** | Administrador de archivos local con pestañas | Búsqueda FTS5 de alto rendimiento, operaciones por lotes |
 | **[file-bricks/ProSync](https://github.com/file-bricks/ProSync)** | Motor de sincronización bidireccional y respaldo SQLite WAL | Puntos de control seguros, zero-egress, registros de auditoría |
 | **[dev-bricks/CodeBox](https://github.com/dev-bricks/CodeBox)** | Cuaderno de notas y fragmentos de código offline | Resaltado de sintaxis, búsqueda instantánea, almacenamiento local |
-| **[ellmos-ai/ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp)** | Operaciones de archivos bajo el protocolo MCP | Herramientas seguras para agentes con protección dry-run |
+| **[open201miles/filecommander-mcp](https://github.com/open201miles/filecommander-mcp)** | Operaciones de archivos bajo el protocolo MCP | Herramientas seguras para agentes con protección dry-run |
 | **[open-bricks/open-bricks](https://github.com/open-bricks)** | Fundación umbrella para aplicaciones de escritorio local-first | Directrices estandarizadas de calidad, empaquetado y privacidad |
 
 ---
